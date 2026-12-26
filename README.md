@@ -1,4 +1,4 @@
-<h1 align="center">Marek (Eda)</h1>
+<h1 align="center">Marek</h1>
 
 <p align="center">
   I build websites, apps and Discord bots, and lead teams.<br>
