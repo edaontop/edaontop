@@ -46,7 +46,7 @@ A Minecraft server. I work on its Discord bot and web store. The code is private
 
 ### Peakstone
 
-<a href="https://peakstone.app"><img src="images/peakstone.png" alt="Peakstone home page: a pixel-art climber on a mountain at night" width="640"></a>
+<a href="https://peakstone.app"><img src="images/peakstone-web.png" alt="Peakstone home page: a pixel-art climber on a mountain at night" width="640"></a>
 
 [Peakstone](https://peakstone.app) is a marketplace for Rust Minecraft mods, where every module is reviewed, signed and sandboxed. I worked on it with Jan1k, who runs it. The code is private.
 
