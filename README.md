@@ -35,6 +35,8 @@ A free, open-source Minecraft client written in Rust. I work with [Jan1k](https:
 
 ### UnstableFFA
 
+<a href="https://unstableffa-store.vercel.app"><img src="images/unstableffa.png" alt="UnstableFFA store with ranks, kits and coins" width="640"></a>
+
 A Minecraft server. I work on its Discord bot and web store. The code is private.
 
 - Moderation cases with their history and proof.
@@ -44,15 +46,13 @@ A Minecraft server. I work on its Discord bot and web store. The code is private
 
 ### Peakstone
 
-<a href="https://peakstone.app"><img src="images/peakstone.png" alt="Peakstone logo" width="140"></a>
+<a href="https://peakstone.app"><img src="images/peakstone.png" alt="Peakstone home page: a pixel-art climber on a mountain at night" width="640"></a>
 
 [Peakstone](https://peakstone.app) is a marketplace for Rust Minecraft mods, where every module is reviewed, signed and sandboxed. I worked on it with Jan1k, who runs it. The code is private.
 
 ### Fuzz Labs
 
-<a href="https://fuzzlabs.in">
-  <img src="https://fuzzlabs.in/og/home.png" alt="Fuzz Labs: Minecraft products, built and run by us" width="640">
-</a>
+<a href="https://fuzzlabs.in"><img src="images/fuzzlabs.png" alt="Fuzz Labs home page: Minecraft products, built and run by us" width="640"></a>
 
 [Fuzz Labs](https://fuzzlabs.in) is a Minecraft studio with its own products. It also builds websites, Discord bots and servers for clients. I work in operations and lead MCClub. The code is private.
 
@@ -66,6 +66,8 @@ A Minecraft server. I work on its Discord bot and web store. The code is private
 
 ### My portfolio
 
+<a href="https://marek-portfolio-psi.vercel.app"><img src="images/portfolio.png" alt="My portfolio: I'm Marek. I build custom websites, apps and bots." width="640"></a>
+
 [marek-portfolio-psi.vercel.app](https://marek-portfolio-psi.vercel.app) has its own design and two languages, with no template or framework. [Source](https://github.com/edaontop/portfolio).
 
 ## Earlier projects
@@ -76,7 +78,7 @@ A Discord bot I built on commission for a game development studio: tickets, revi
 
 ### Desktop Dog
 
-<img src="images/dog.gif" alt="A pixel-art puppy walking, wagging and carrying a ball" width="200">
+<a href="https://github.com/edaontop/dog"><img src="images/dog.png" alt="Twelve poses of a pixel-art puppy" width="640"></a>
 
 A pixel-art puppy that lives on the Windows desktop. He walks along the taskbar, naps and fetches what you throw. [Code and download](https://github.com/edaontop/dog).
 
