@@ -72,13 +72,13 @@ A Minecraft server. I work on its Discord bot and web store. The code is private
 
 ### Sniffer Studio bot
 
-A Discord bot I built on commission for a game development studio: tickets, reviews, suggestions, polls and giveaways.
+A Discord bot I built on commission for a game development studio: tickets, reviews, suggestions, polls and giveaways. [Code](https://github.com/edaontop/sniffer-studio).
 
 ### Desktop Dog
 
 <img src="images/dog.gif" alt="A pixel-art puppy walking, wagging and carrying a ball" width="200">
 
-A pixel-art puppy that lives on the Windows desktop. He walks along the taskbar, naps and fetches what you throw.
+A pixel-art puppy that lives on the Windows desktop. He walks along the taskbar, naps and fetches what you throw. [Code and download](https://github.com/edaontop/dog).
 
 ## Contact
 
