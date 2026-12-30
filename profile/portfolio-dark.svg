@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" role="img" aria-label="Portfolio">
-  <rect x=".5" y=".5" width="399" height="129" rx="8" fill="#0d1117" stroke="#30363d"/>
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="22" y="35" font-size="17" font-weight="600" fill="#4493f8">Portfolio</text>
-    <text font-size="14" fill="#9198a1"><tspan x="22" y="61">My website, with its own design</tspan><tspan x="22" y="81">in two languages.</tspan></text>
-    <circle cx="28" cy="107" r="6" fill="#e34c26"/>
-    <text x="41" y="111.500" font-size="13" fill="#9198a1">HTML, CSS, JavaScript</text>
-  </g>
-</svg>

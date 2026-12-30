@@ -8,7 +8,7 @@
         I'm a developer based in Prague. I build websites, apps and Discord bots, and lead teams.
       </p>
       <p>
-        <a href="https://marek-portfolio-psi.vercel.app">Portfolio</a> | <a href="https://discord.com/users/760153843547242506">Discord</a>
+        <a href="https://discord.com/users/760153843547242506">Discord</a>
       </p>
     </td>
     <td width="170" align="center">
@@ -29,9 +29,6 @@
 <p align="center">
   <a href="https://github.com/makoclient/makoclient"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/mako-client-dark.svg"><img src="./profile/mako-client-light.svg" alt="Mako Client"></picture></a>
   <a href="https://github.com/edaontop/sniffer-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sniffer-studio-dark.svg"><img src="./profile/sniffer-studio-light.svg" alt="Sniffer Studio bot"></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/edaontop/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/portfolio-dark.svg"><img src="./profile/portfolio-light.svg" alt="Portfolio"></picture></a>
 </p>
 
 ## Private Projects
